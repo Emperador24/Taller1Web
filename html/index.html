@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Restaurante</title>
+
+    <!-- Enlace al archivo CSS externo -->
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+    <!-- Encabezado principal -->
+    <header>
+        <h1>Restaurante </h1>
+        <p>Comida tradicional con el mejor sabor</p>
+    </header>
+
+    <!-- Menú de navegación -->
+    <nav>
+        <ul>
+            <li><a href="#menu">Menú</a></li>
+            <li><a href="#pedido">Pedido</a></li>
+            <li><a href="#reserva">Reservas</a></li>
+            <li><a href="#ventas">Más vendidos</a></li>
+        </ul>
+    </nav>
+
+    <!-- Sección menú digital -->
+    <section id="menu">
+        <h2>Menú Digital</h2>
+
+        <article class="plato">
+            <img src="../platos/plato1.png" alt="Plato fuerte">
+            <h3>Carne Asada</h3>
+            <p><strong>Categoría:</strong> Plato fuerte</p>
+            <p>Deliciosa carne asada acompañada de papas y ensalada.</p>
+            <p class="precio">$25.000</p>
+        </article>
+
+        <article class="plato">
+            <img src="../platos/plato2.png" alt="Entrada">
+            <h3>Empanadas</h3>
+            <p><strong>Categoría:</strong> Entrada</p>
+            <p>Empanadas crocantes rellenas de carne.</p>
+            <p class="precio">$8.000</p>
+        </article>
+
+        <article class="plato">
+            <img src="../platos/plato3.png" alt="Postre">
+            <h3>Torta de Chocolate</h3>
+            <p><strong>Categoría:</strong> Postre</p>
+            <p>Torta húmeda de chocolate con salsa.</p>
+            <p class="precio">$10.000</p>
+        </article>
+    </section>
+
+    <!-- Sección realizar pedido -->
+    <section id="pedido">
+        <h2>Realizar Pedido</h2>
+
+        <form>
+            <label>Plato:
+                <select>
+                    <option>Carne Asada</option>
+                    <option>Empanadas</option>
+                    <option>Torta de Chocolate</option>
+                </select>
+            </label>
+
+            <label>Cantidad:
+                <input type="number" min="1">
+            </label>
+
+            <label>Precio total (simulado):
+                <input type="text" placeholder="$0.00" disabled>
+            </label>
+
+            <button type="submit">Enviar pedido</button>
+        </form>
+    </section>
+
+    <!-- Sección reserva -->
+    <section id="reserva">
+        <h2>Reservar Mesa</h2>
+
+        <form>
+            <label>Número de personas:
+                <input type="number" min="1">
+            </label>
+
+            <label>Edades:
+                <input type="text" placeholder="Ej: 25, 30, 18">
+            </label>
+
+            <label>Tipo de evento:
+                <select>
+                    <option>Cumpleaños</option>
+                    <option>Evento de trabajo</option>
+                    <option>Evento familiar</option>
+                </select>
+            </label>
+
+            <button type="submit">Reservar</button>
+        </form>
+    </section>
+
+    <!-- Sección platos más vendidos -->
+    <section id="ventas">
+        <h2>Platos Más Vendidos del Día</h2>
+
+        <ul>
+            <li>🥇 Carne Asada – 35 pedidos</li>
+            <li>🥈 Empanadas – 28 pedidos</li>
+            <li>🥉 Torta de Chocolate – 20 pedidos</li>
+        </ul>
+    </section>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>© 2026 Restaurante El Buen Sabor</p>
+    </footer>
+
+</body>
+</html>
